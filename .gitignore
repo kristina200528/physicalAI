@@ -226,3 +226,10 @@ logs/my_first_run/*
 !logs/my_first_run/experiments.tsv
 !logs/my_first_run/novnc-desktop.png
 !logs/my_first_run/panda-video-frame.png
+
+# Практика 2
+!/practice2/logs/*/evaluation.mp4
+!/practice2/logs/*/model_499.pt
+!/practice2/logs/*/model_1000.pt
+!/practice2/logs/*/training.log
+!/practice2/logs/*/evaluation.log

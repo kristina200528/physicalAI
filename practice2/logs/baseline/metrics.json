@@ -1,0 +1,11 @@
+{
+  "mean_reward": 691.24,
+  "successes": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "training_seconds": 1381,
+  "num_envs": 1024,
+  "iterations": 1001,
+  "seed": 1,
+  "eval_seed": 42
+}
