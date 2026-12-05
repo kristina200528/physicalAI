@@ -1,0 +1,23 @@
+﻿experiment	cube_x	cube_y	obs_noise	grasps	episodes	placements	mean_reward	video
+in-domain			0.0	0	10	0	699.63	exp1_indomain.mp4
+position trial	0.15	0.1	0.0	0	10	0	379.06	-
+position trial	0.25	0.15	0.0	0	10	0	439.69	-
+position trial	0.609	-0.01	0.0	0	10	0	726.93	-
+position trial	0.519	0.03	0.0	0	10	0	689.17	-
+position trial	0.43	0.07	0.0	0	10	0	621.42	-
+position trial	0.34	0.11	0.0	0	10	0	469.58	-
+position trial	0.494	-0.045	0.0	0	10	0	672.46	-
+position trial	0.38	-0.08	0.0	0	10	0	550.09	-
+position trial	0.265	-0.115	0.0	0	10	0	458.35	-
+position trial	0.15	-0.15	0.0	0	10	0	428.97	-
+position trial	0.532	0.068	0.0	0	10	0	691.26	-
+position trial	0.455	0.145	0.0	1	10	0	515.92	-
+position trial	0.377	0.223	0.0	0	10	0	527.66	-
+position trial	0.3	0.3	0.0	0	10	0	381.60	-
+position trial	0.544	-0.082	0.0	0	10	0	692.37	-
+position trial	0.48	-0.155	0.0	0	10	0	653.07	-
+position trial	0.415	-0.227	0.0	0	10	0	597.35	-
+position trial	0.35	-0.3	0.0	0	10	0	587.42	-
+position final	0.15	0.1	0.0	0	10	0	379.06	exp2_cube.mp4
+noise trial			0.02	0	10	0	471.64	-
+noise final			0.02	0	10	0	471.64	exp3_noise.mp4

@@ -207,6 +207,22 @@ marimo/_lsp/
 __marimo__/
 
 # ── Проект: логи, чекпоинты, видео ──
-logs/
 *.mp4
 *.pt
+logs/*
+!logs/my_first_run/
+logs/my_first_run/*
+!logs/my_first_run/config.json
+!logs/my_first_run/events.out.tfevents.*
+!logs/my_first_run/model_50.pt
+!logs/my_first_run/model_500.pt
+!logs/my_first_run/model_1000.pt
+!logs/my_first_run/video.mp4
+!logs/my_first_run/video_iter50.mp4
+!logs/my_first_run/video_iter500.mp4
+!logs/my_first_run/exp1_indomain.mp4
+!logs/my_first_run/exp2_cube.mp4
+!logs/my_first_run/exp3_noise.mp4
+!logs/my_first_run/experiments.tsv
+!logs/my_first_run/novnc-desktop.png
+!logs/my_first_run/panda-video-frame.png
