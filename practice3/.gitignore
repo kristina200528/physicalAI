@@ -1,0 +1,15 @@
+# Локальные данные и файлы экспериментов
+/dataset/*
+!/dataset/demo/
+!/dataset/waypoint_demo/
+/dataset/demo/*
+!/dataset/demo/episode_0000.npz
+/dataset/waypoint_demo/*
+!/dataset/waypoint_demo/episode_0000.npz
+
+# Артефакты сдачи
+!/checkpoints/rl_expert.pt
+!/logs/rl-rollout.log
+!/logs/bc_1k/rollout.log
+!/logs/bc_10k/rollout.log
+!/logs/waypoint-demo.mp4
